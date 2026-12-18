@@ -1,156 +1,32 @@
-# Saketh Decharaju
+[![Saketh Decharaju · Applied AI engineer working on developer tools and coding agent research](assets/masthead.png)](https://saketh-decharaju.pages.dev/)
 
-## Applied AI Systems Engineer | Edge AI | Realtime Inference | Intelligent Platforms
+[Portfolio](https://saketh-decharaju.pages.dev/) · [Research](https://saketh-decharaju.pages.dev/#research) · [Résumé](https://saketh-decharaju.pages.dev/Saketh_Decharaju_Resume.pdf) · [Email](mailto:saketh1125pu@gmail.com)
 
-Designing AI systems that operate under real-world constraints involving latency, scalability, edge deployment, realtime processing, and production-oriented architecture.
+I build tools that help developers and AI agents understand unfamiliar code. I’m finishing my B.Tech in Computer Science and Engineering (AI & ML) in Hyderabad, India, and I’m **open to remote AI internships**.
 
-My primary interests include:
+## How much code does an agent need to read?
 
-- Edge AI & Mobile Inference
-- Realtime Machine Learning Systems
-- Applied Computer Vision
-- RAG & Knowledge Systems
-- Distributed System Design
-- Intelligent Automation
-- Civic-Tech Infrastructure
-- Financial Intelligence Systems
-- Offline-First AI Platforms
+I built [Weave](https://weave-beta.pages.dev/) for Windows. It indexes a repository locally, answers questions with file and line references, and lets coding agents request source context through MCP.
 
----
+A search can find the right file and still miss the line that changes the answer. I measure both the tokens an agent spends and the evidence it brings back.
 
-## Engineering Focus
+| What I tested | What I measured |
+| --- | --- |
+| Three targeted lookups in one repository, each repeated three times | My prototype used **63.27% fewer total tokens** than native tools. All nine answers passed fact and citation checks. |
+| Eight questions in two rounds with the tool order reversed | Weave covered **48 of 48 expected facts** and used **20.9% fewer uncached input and output tokens combined** across all 16 pairs. |
+| Two historical retrieval sets of 12 questions each | Weave returned every required source reference for **12 of 12 questions on each set**. |
 
-I work on building practical AI systems that combine:
+[Try the Windows beta](https://github.com/saketh1125/weave-downloads) · [Compare both rounds](https://saketh-decharaju.pages.dev/#research) · [Download the study](https://saketh-decharaju.pages.dev/Weave_Evidence.pdf)
 
-- low-latency inference pipelines
-- scalable backend architectures
-- realtime data processing
-- multimodal intelligence systems
-- optimization for constrained hardware
-- production-oriented system design
+## Projects you can inspect
 
-Rather than isolated ML experimentation, I focus on end-to-end engineering pipelines involving preprocessing, inference orchestration, optimization, integration, and deployment.
+- **[Argus](https://github.com/saketh1125/Argus)** · Follow a candidate patch through a seven-stage Go pipeline. The bundled example shows how a proposed fix gets held back when it cannot be verified.
+- **[PramanaGST](https://github.com/saketh1125/PramanaGST)** · Trace an invoice mismatch through a graph of tax records and see the transactions behind a vendor risk score.
+- **[Unfalter](https://github.com/saketh1125/unfalter)** · Compare CPU performance against a machine’s own history. I shipped desktop packages for Windows and Linux.
+- **[LexCite](https://github.com/saketh1125/LexCite)** · See how a retrieval API handles a question when the documents support a related claim but leave the actual question unanswered.
 
----
+## Open source
 
-# Flagship Projects
+**[pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio/pull/1606)** · Removed the pytest upper bound in a merged change shipped in [v1.4.1.post1](https://github.com/pytest-dev/pytest-asyncio/releases/tag/v1.4.1.post1).
 
-## PratibimbAI
-Selected among the **Top 30 Teams in SANKALP by Cograd**.
-
-PratibimbAI focuses on intelligent AI-assisted analytical workflows and production-oriented applied intelligence systems.
-
-### Key Areas
-- Applied AI engineering
-- Intelligent workflow systems
-- AI-assisted analytical platforms
-- Product-oriented system design
-
----
-
-## PramanaGST
-Graph-driven financial intelligence and scam-detection platform focused on identifying suspicious transactional relationships and anomaly patterns.
-
-### System Concepts
-- Circular transaction analysis
-- Relationship graph intelligence
-- Financial anomaly detection
-- Fraud-pattern exploration
-- GST ecosystem analysis
-
----
-
-## Abhaya-Netra
-Realtime deepfake and anomaly detection system optimized for mobile devices.
-
-Designed around strict engineering constraints requiring:
-
-- rapid preprocessing
-- realtime inference
-- prediction smoothing
-- UI synchronization
-- continuous inference cycles
-
-The system targets sub-second processing responsiveness on mid-range mobile hardware.
-
-### Technical Focus
-- Edge AI
-- Realtime ML pipelines
-- Mobile inference optimization
-- Computer Vision systems
-- Latency-sensitive engineering
-- End-to-end inference orchestration
-
----
-
-## Civic-Link
-Large-scale civic-tech platform currently under development with a production-oriented architecture.
-
-The project is being designed around:
-
-- scalable backend systems
-- modular services
-- robust API infrastructure
-- distributed workflows
-- automation pipelines
-- production-grade deployment architecture
-
----
-
-## Veritas-RAG
-Exploration of retrieval-augmented generation architectures and intelligent knowledge retrieval systems.
-
-### Technical Areas
-- Retrieval pipelines
-- Vector search systems
-- Context-aware generation
-- AI-assisted information retrieval
-- Knowledge orchestration systems
-
----
-
-## Technical Domains
-
-```text
-AI Systems Engineering
-Edge AI
-Realtime Inference
-Distributed Systems
-Computer Vision
-RAG Architectures
-System Design
-Multimodal AI
-Backend Engineering
-Mobile AI Optimization
-Scalable Infrastructure
-Civic-Tech
-Financial Intelligence
-```
-
----
-
-# Achievements
-
-- Winner at Techfest IIT Bombay with the project **SuvyAIkth**
-- Selected among Top 30 Teams in **SANKALP by Cograd**
-- 3rd Place at **Vivriti Capital Competition at IIT Hyderabad**
-- Building AI systems focused on practical deployment constraints and production-grade engineering
-
----
-
-# Current Direction
-
-Currently focused on developing:
-
-- production-grade intelligent systems
-- scalable AI infrastructure
-- offline-first AI platforms
-- realtime inference architectures
-- constraint-aware AI deployment pipelines
-- intelligent civic and financial systems
-
----
-
-# GitHub
-
-- GitHub: https://github.com/saketh1125
+**[SciPy XSF](https://github.com/scipy/xsf/pull/381)** · Proposed a fix for real-valued `lqmn` below −1, with 15 regression inputs.

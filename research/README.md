@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 27 December 2026 · [Six perfectly valid top tens](recall-ties/)
+
+Four documents tied for two spots in a synthetic search. Six equally valid pages scored between 80% and 100% against one reference set. [Run the exhaustive check](recall-ties/check.py) to see why an extra tied document must never hide a missing closer one.
+
 ## 27 December 2026 · [Two ways a plausible answer can fail](answer-checks/)
 
 I ran the same six inputs on two versions of Zod. Four changed behavior, including a default value that suddenly kept its spaces. In a separate PostgreSQL example, a stale query returned the right number of rows and the wrong order IDs. [Run both checks](answer-checks/#reproduce).

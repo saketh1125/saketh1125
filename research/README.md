@@ -70,4 +70,18 @@ I also divided total tokens across all attempts by the number of fully correct a
 
 The first build across six repositories took 841.15 seconds for 1,301 files. Reusing cached data brought the rebuild to 19.39 seconds, **97.7% less time**. A second rebuild took 20.02 seconds.
 
+### Does the index still find the right code after a fix?
+
+Tinyspy changed a helper. Five calls to it lived in a file that hadn’t changed at all. I wanted to see which version of the helper Weave would find from those calls.
+
+I updated an existing index across one real change in each of three TypeScript projects. I also built a fresh index at each new revision. **All 19 calls I checked led to the updated code.** The indexed text and vectors matched the fresh builds across all 1,112 active code chunks.
+
+| Change | Distinct embedding inputs reused | Calls pointing to current code | Matching chunks |
+| --- | ---: | ---: | ---: |
+| [Colord · color mixing](https://github.com/omgovich/colord/commit/77e6640c7ced97792838ca9d522cf69f4d6bfc18) | 689 of 700 (98.4%) | 1 of 1 | 704 |
+| [Tinyspy · property definition](https://github.com/tinylibs/tinyspy/commit/0372bfb952fe761742f1b96165c3b6a25d499588) | 205 of 213 (96.2%) | 9 of 9 | 236 |
+| [Pathe · path normalization](https://github.com/unjs/pathe/commit/a8b484075fed602ac68080e93f253cf0bf30e239) | 162 of 168 (96.4%) | 9 of 9 | 172 |
+
+The percentages count how often Weave could reuse an existing embedding for a distinct input. I picked calls that kept their destinations while the underlying functions changed. This checks index freshness on those three revisions. Answer quality, token use and elapsed time need separate tests.
+
 [More experiments](https://saketh-decharaju.pages.dev/#research) · [Earlier eight-question study (PDF)](https://saketh-decharaju.pages.dev/Weave_Evidence.pdf)

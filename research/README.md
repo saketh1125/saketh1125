@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 27 December 2026 · [Three callers behind a zero](caller-coverage/)
+
+I changed a pricing function. Three outputs moved, but GitNexus reported zero callers. I traced it to a default export and [opened a fix](https://github.com/abhigyanpatwari/GitNexus/pull/4842). The [six-case replay](caller-coverage/check.mjs) checks which callers appear, how many calls away they are and whether an unrelated function with the same name gets pulled in.
+
 ## 27 December 2026 · [A new issue can still touch a familiar file](patch-overlap/)
 
 I compared the file paths in 500 SWE-bench Verified reference fixes. **320 touched a file that another fix touched too.** I tried two ways to set aside 100 issues. One shared paths with the other group on 59 issues. The other shared none, but the repository mix changed. [Check the numbers](patch-overlap/results.txt) or [reproduce the analysis](patch-overlap/#reproduce).

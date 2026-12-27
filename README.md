@@ -8,7 +8,7 @@ I’m Saketh, a final-year computer science student in Hyderabad. I build tools 
 
 A coding agent can find the right file and still miss the test that explains a bug. I built [Weave](https://weave-beta.pages.dev/) to help agents find those lines. It runs on Windows, indexes code locally and works with agents through MCP.
 
-My research spans **307 questions across 41 JavaScript and TypeScript repositories**. Here are two experiments where I checked what the agent got right alongside how many tokens it used.
+My research spans **323 questions across 41 JavaScript and TypeScript repositories**. Here are two experiments where I checked what the agent got right alongside how many tokens it used.
 
 | What I compared | What changed |
 | --- | --- |

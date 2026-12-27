@@ -14,9 +14,9 @@ I took six job descriptions where a passage allowed remote work from India. Show
 
 This is a small, independent test of how much evidence survives in a snippet. I used word positions and manual labels. No model or Weave runs went into this result. [Run the replay](evidence-windows/#run-locally) or [see every comparison](evidence-windows/results.txt).
 
-## 26 December 2026 · Weave and coding agents
+## 27 December 2026 · Weave and coding agents
 
-Across my studies I’ve tested **307 distinct questions across 41 JavaScript and TypeScript repositories**. The two comparisons below use different baselines, so each percentage belongs to its own set of questions.
+Across my studies I’ve tested **323 distinct questions across 41 JavaScript and TypeScript repositories**. The first count covered 307 questions. Two more sets of eight brought the total to 323. The two comparisons below use different baselines, so each percentage belongs to its own set of questions.
 
 | Test | Setup | Fully correct answers | Total client tokens |
 | --- | --- | ---: | ---: |

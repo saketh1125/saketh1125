@@ -1,0 +1,5 @@
+repository,questions,fully_correct_before,fully_correct_after,total_tokens_before,total_tokens_after,reduction_percent,requests_before,requests_after,uncached_input_plus_output_before,uncached_input_plus_output_after,facts_before,facts_after,lighter_turns_of_five
+neverthrow,10,9,10,600556,251070,58.2,23,10,20982,17965,29,30,5
+superstruct,10,7,8,575613,260759,54.7,21,10,20258,18158,27,28,5
+typedi,10,9,9,414640,323397,22.0,15,12,21610,20763,29,29,5
+fast-glob,10,5,7,476407,456700,4.1,18,17,20104,38293,22,25,3

@@ -39,6 +39,21 @@ Across my studies I’ve tested **323 distinct questions across 41 JavaScript an
 
 I counted an answer as fully correct when it included all three expected facts. On the 40 questions the agent made 49 model requests with the revised version, down from 77. Total client tokens include cached input, uncached input and output. They measure how much text the client processed. The dollar cost depends on how a provider charges for each kind of token.
 
+### Did one repository account for the whole improvement?
+
+Total token use fell in all four repositories. On neverthrow, the agent got every question right and used 58.2% fewer tokens. The biggest gain in correct answers came on fast-glob, where token use changed the least.
+
+| Repository | Fully correct out of 10 | Model requests | Total client tokens | Reduction |
+| --- | ---: | ---: | ---: | ---: |
+| neverthrow | 9 → 10 | 23 → 10 | 600,556 → 251,070 | 58.2% |
+| superstruct | 7 → 8 | 21 → 10 | 575,613 → 260,759 | 54.7% |
+| typedi | 9 → 9 | 15 → 12 | 414,640 → 323,397 | 22.0% |
+| fast-glob | 5 → 7 | 18 → 17 | 476,407 → 456,700 | 4.1% |
+
+Each row compares the earlier and revised versions of Weave on the same ten questions. The model and settings stayed fixed. The build and run order changed. Across the 20 turns of two questions each, 18 used fewer tokens. This was a development replay.
+
+I also divided total tokens across all attempts by the number of fully correct answers. That went from about 68,907 to 37,998 tokens per correct answer, a **44.9% reduction**. Cached input accounts for the drop in total tokens. The change in a bill depends on the provider’s rates. [Check the aggregate counts](Weave-40.csv).
+
 ### How long does it take to index the same code again?
 
 The first build across six repositories took 841.15 seconds for 1,301 files. Reusing cached data brought the rebuild to 19.39 seconds, **97.7% less time**. A second rebuild took 20.02 seconds.

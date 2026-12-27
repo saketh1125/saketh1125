@@ -36,3 +36,5 @@ python -m unittest -v replay
 The queries match 6, 5 and 8 of the 8 hand-labelled decisions respectively. The tests also check the third query across all 720 insertion orders of the six rows. Those are permutations of one fixture. Counting them as 720 customer conversations would be misleading.
 
 I supplied the message meaning, deal, topic and both timestamps. Every message in scope is a full replacement from the same authority, timestamps are distinct, and “hold” stays in the history. Partial edits, conflicting authors and clock ties need explicit rules. No model, production CRM or Weave benchmark is involved.
+
+**Follow-up.** [Which response was faster?](streaming.md) A streaming assistant can show the first token sooner and still take longer to give the user a supported answer.

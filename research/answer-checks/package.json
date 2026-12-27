@@ -1,0 +1,1 @@
+{"name":"retrieval-checks","private":true,"type":"module","scripts":{"test":"node versions.mjs && node migration.mjs"},"dependencies":{"@electric-sql/pglite":"0.6.4","zod3":"npm:zod@3.25.76","zod4":"npm:zod@4.1.12"}}

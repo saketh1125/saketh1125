@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 27 December 2026 · [Two ways a plausible answer can fail](answer-checks/)
+
+I ran the same six inputs on two versions of Zod. Four changed behavior, including a default value that suddenly kept its spaces. In a separate PostgreSQL example, a stale query returned the right number of rows and the wrong order IDs. [Run both checks](answer-checks/#reproduce).
+
 ## 27 December 2026 · [The right page, the wrong 128 words](evidence-windows/)
 
 I took six job descriptions where a passage allowed remote work from India. Showing the first 128 words preserved that passage in none of the six. A 64-word excerpt around the first mention of “remote” kept it in all six.

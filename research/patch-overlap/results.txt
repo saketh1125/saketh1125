@@ -1,0 +1,22 @@
+Issues: 500
+Repositories: 12
+File headers: 623
+Distinct (repository, path) pairs: 373
+Issues sharing a path with another issue: 320
+Connected components: 254
+Component size -> count: {1: 180, 2: 40, 3: 17, 4: 5, 5: 4, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 16: 1, 20: 1, 73: 1}
+Expected overlap in a uniform 100 of 500: 59.6817
+
+SHA-256 of issue ID
+  Selected issues sharing a path with the other 400: 59
+  Singletons among selected: 41
+  Repositories represented: 10
+  Selection digest: 18e22780745794b79b0778121db40a956e5e42d757f880a7747776ec024710b6
+Whole components
+  Selected issues sharing a path with the other 400: 0
+  Singletons among selected: 43
+  Repositories represented: 9
+  Selection digest: a310b1fd4046ef36ff6c97b96288ba8a7b6747b739ca146e541396f3962f43ae
+Header parser and pairwise intersections agree on all 500 issues.
+5,000 samples: mean 59.7176, standard deviation 4.54
+Nearest-rank 5th and 95th percentiles: 52 67

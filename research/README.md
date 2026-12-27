@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 27 December 2026 · [Should the assistant still book Thursday?](as-of/)
+
+At 09:35, three queries on the same six messages suggest Tuesday, Thursday and “hold.” One query reads a message from the future. Another revives a cancelled plan. [Replay eight decisions in SQLite](as-of/replay.py) and check which message supports each answer.
+
 ## 27 December 2026 · [Six perfectly valid top tens](recall-ties/)
 
 Four documents tied for two spots in a synthetic search. Six equally valid pages scored between 80% and 100% against one reference set. [Run the exhaustive check](recall-ties/check.py) to see why an extra tied document must never hide a missing closer one.

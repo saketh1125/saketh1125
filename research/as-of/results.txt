@@ -1,0 +1,14 @@
+Decision time in UTC. A dash means no visible message.
+query                   action + source errors
+last synced             6/8             09:28, 09:35
+event time only         5/8             09:00, 09:15, 09:35
+visible then ordered    8/8             none
+
+09:00 last synced: - | event time only: Tuesday/a | visible then ordered: -
+09:01 last synced: Tuesday/a | event time only: Tuesday/a | visible then ordered: Tuesday/a
+09:15 last synced: Tuesday/a | event time only: Thursday/b | visible then ordered: Tuesday/a
+09:21 last synced: hold/c | event time only: hold/c | visible then ordered: hold/c
+09:27 last synced: hold/c | event time only: hold/c | visible then ordered: hold/c
+09:28 last synced: Thursday/b | event time only: hold/c | visible then ordered: hold/c
+09:35 last synced: Thursday/b | event time only: Tuesday/f | visible then ordered: hold/c
+09:40 last synced: Tuesday/f | event time only: Tuesday/f | visible then ordered: Tuesday/f

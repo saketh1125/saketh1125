@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 28 December 2026 · [Two correct lookups gave me a nine-second timeout that never existed](snapshot-replay/)
+
+Every version allowed six seconds. Combining values from different versions produced an impossible total in five of ten synthetic schedules. I tried two ways to keep the answer consistent in LanceDB. [Run the replay](snapshot-replay/replay.py) or [read all ten results](snapshot-replay/run.txt).
+
 ## 27 December 2026 · [Two messages sent. One customer still waiting.](retry-window/)
 
 Two orders needed the same confirmation. I tried two ways to decide when to retry a message. Both passed 9 of 16 cases. Checking the text alone left a customer waiting in four cases. Checking the order ID never missed a customer, though some got duplicates. [Replay the cases](retry-window/run.py) or [check the counts](retry-window/verify.py).

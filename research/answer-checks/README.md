@@ -40,4 +40,12 @@ npm ci --ignore-scripts
 npm test
 ```
 
+## Follow-up · A citation can move without changing the source count
+
+In a [public API example](https://serpapi.com/ai-overview), the opening paragraph and first three visible list items carry nine links to four sources. My first pass through the top-level blocks kept just three links. The rest belonged to the list items.
+
+I then swapped one reference between two list items. Every source still appeared the right number of times. Each item even had the right number of citations. Only comparing each claim with its sources caught the swap.
+
+Run [`python citations.py`](citations.py) with Python 3.10+. The script uses the visible reference indices and a deliberately broken conversion. It makes no API calls and says nothing about the provider’s own conversion.
+
 [All research notes](../)

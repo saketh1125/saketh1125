@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 27 December 2026 · [Two messages sent. One customer still waiting.](retry-window/)
+
+Two orders needed the same confirmation. I tried two ways to decide when to retry a message. Both passed 9 of 16 cases. Checking the text alone left a customer waiting in four cases. Checking the order ID never missed a customer, though some got duplicates. [Replay the cases](retry-window/run.py) or [check the counts](retry-window/verify.py).
+
 ## 27 December 2026 · [Nine clean merges. Three wrong reports.](merge-check/)
 
 I built six branches of a ticketing app and tried all nine pairs of ticket changes and reporting rules. Git merged them cleanly. The existing tests passed. A small checker found three failures, two of which needed a sequence of actions to reproduce. [Replay the experiment](merge-check/#reproduce-locally).

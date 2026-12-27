@@ -1,0 +1,9 @@
+{"action":"pause","report":"non-open","passed":3,"states":3,"witnesses":[{"steps":["pause"],"ticket":{"id":7,"status":"paused","closedAt":null},"expected":[],"actual":[7]}]}
+{"action":"pause","report":"timestamp","passed":3,"states":3,"witnesses":[]}
+{"action":"pause","report":"exact","passed":3,"states":3,"witnesses":[]}
+{"action":"archive","report":"non-open","passed":3,"states":3,"witnesses":[{"steps":["close","archive"],"ticket":{"id":7,"status":"archived","closedAt":42},"expected":[],"actual":[7]}]}
+{"action":"archive","report":"timestamp","passed":3,"states":3,"witnesses":[{"steps":["close","archive"],"ticket":{"id":7,"status":"archived","closedAt":42},"expected":[],"actual":[7]}]}
+{"action":"archive","report":"exact","passed":3,"states":3,"witnesses":[]}
+{"action":"tag","report":"non-open","passed":3,"states":4,"witnesses":[]}
+{"action":"tag","report":"timestamp","passed":3,"states":4,"witnesses":[]}
+{"action":"tag","report":"exact","passed":3,"states":4,"witnesses":[]}

@@ -1,0 +1,30 @@
+# Research notes
+
+[Saketh Decharaju](https://saketh-decharaju.pages.dev/) · [GitHub](https://github.com/saketh1125) · [Weave](https://weave-beta.pages.dev/)
+
+I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
+
+## 27 December 2026 · [The right page, the wrong 128 words](evidence-windows/)
+
+I took six job descriptions where a passage allowed remote work from India. Showing the first 128 words preserved that passage in none of the six. A 64-word excerpt around the first mention of “remote” kept it in all six.
+
+This is a small, independent test of how much evidence survives in a snippet. I used word positions and manual labels. No model or Weave runs went into this result. [Run the replay](evidence-windows/#run-locally) or [see every comparison](evidence-windows/results.txt).
+
+## 26 December 2026 · Weave and coding agents
+
+Across my studies I’ve tested **307 distinct questions across 41 JavaScript and TypeScript repositories**. The two comparisons below use different baselines, so each percentage belongs to its own set of questions.
+
+| Test | Setup | Fully correct answers | Total client tokens |
+| --- | --- | ---: | ---: |
+| 40 TypeScript questions | Earlier Weave | 30/40 | 2,067,216 |
+| Same 40 questions | Revised Weave | **34/40** | **1,291,926 (37.5% fewer)** |
+| 16 questions across four TypeScript repositories | Agent’s usual tools, recorded run | 15/16 | 587,964 |
+| Same 16 questions | Revised Weave | **16/16** | **419,559 (28.6% fewer)** |
+
+I counted an answer as fully correct when it included all three expected facts. On the 40 questions the agent made 49 model requests with the revised version, down from 77. Total client tokens include cached input, uncached input and output. They measure how much text the client processed. The dollar cost depends on how a provider charges for each kind of token.
+
+### How long does it take to index the same code again?
+
+The first build across six repositories took 841.15 seconds for 1,301 files. Reusing cached data brought the rebuild to 19.39 seconds, **97.7% less time**. A second rebuild took 20.02 seconds.
+
+[More experiments](https://saketh-decharaju.pages.dev/#research) · [Earlier eight-question study (PDF)](https://saketh-decharaju.pages.dev/Weave_Evidence.pdf)

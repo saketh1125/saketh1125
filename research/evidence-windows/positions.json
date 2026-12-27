@@ -1,0 +1,220 @@
+[
+  {
+    "board": "exa",
+    "role": "Forward Deployed Engineer, APJ",
+    "url": "https://jobs.ashbyhq.com/exa/8dc40d41-c1f3-4796-aed7-b614bcef1d72",
+    "location": "Singapore",
+    "words": 804,
+    "india": [
+      186,
+      693
+    ],
+    "remote": [
+      182,
+      687
+    ],
+    "sha256": "31cf52b32574bbab611328f164ffebf9de24be0d464ca706404b7c276fe971f4",
+    "evidence": [
+      [
+        182,
+        187
+      ],
+      [
+        684,
+        696
+      ]
+    ]
+  },
+  {
+    "board": "exa",
+    "role": "Solutions Architect, India",
+    "url": "https://jobs.ashbyhq.com/exa/89efced9-7799-459b-997c-a8a3df5780c4",
+    "location": "India",
+    "words": 733,
+    "india": [
+      654
+    ],
+    "remote": [
+      651
+    ],
+    "sha256": "ce3e169adb4bdfe962131e469587db0ec876514aa3241a30914d912eb37d7795",
+    "evidence": [
+      [
+        648,
+        655
+      ]
+    ]
+  },
+  {
+    "board": "clickhouse",
+    "role": "Senior Forward-Deployed Engineer - India",
+    "url": "https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
+    "location": "India",
+    "words": 892,
+    "india": [
+      84,
+      504,
+      535
+    ],
+    "remote": [
+      502,
+      687,
+      744
+    ],
+    "sha256": "f35be80fe5074315e68cc48c882e6aa2815075dce6f7e911ae678a88808547ae",
+    "evidence": [
+      [
+        499,
+        505
+      ]
+    ]
+  },
+  {
+    "board": "clickhouse",
+    "role": "Technical Account Manager Architect - India",
+    "url": "https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40",
+    "location": "India",
+    "words": 848,
+    "india": [
+      120,
+      465,
+      482,
+      491
+    ],
+    "remote": [
+      643,
+      700
+    ],
+    "sha256": "0973bd6e5e08e05892c53cdb74973e88062e609e8630a49578fec6dfae3bf583",
+    "evidence": []
+  },
+  {
+    "board": "clickhouse",
+    "role": "Enterprise Account Executive - Delhi",
+    "url": "https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8",
+    "location": "India",
+    "words": 546,
+    "india": [
+      43
+    ],
+    "remote": [
+      312,
+      341,
+      398
+    ],
+    "sha256": "f95cb2a89ee16469668d66f398712cbf8b30b18cda7645bc9da52e9bdcdad110",
+    "evidence": []
+  },
+  {
+    "board": "clickhouse",
+    "role": "Senior Software Engineer - Cloud Operator",
+    "url": "https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6",
+    "location": "United States",
+    "words": 580,
+    "india": [
+      104
+    ],
+    "remote": [
+      375,
+      432
+    ],
+    "sha256": "bd1d7a031006692bad5a73289454d216c7731db3327b01a1765045857eefea9d",
+    "evidence": []
+  },
+  {
+    "board": "clickhouse",
+    "role": "Senior Software Engineer - Cloud Operator",
+    "url": "https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232",
+    "location": "United Kingdom",
+    "words": 580,
+    "india": [
+      104
+    ],
+    "remote": [
+      375,
+      432
+    ],
+    "sha256": "bd1d7a031006692bad5a73289454d216c7731db3327b01a1765045857eefea9d",
+    "evidence": []
+  },
+  {
+    "board": "elevenlabs",
+    "role": "Deployment Strategist Lead - India",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/6b5a902d-49ea-4fa9-ab67-d6e88c361695",
+    "location": "India",
+    "words": 994,
+    "india": [
+      915
+    ],
+    "remote": [
+      906
+    ],
+    "sha256": "be55cf428f43b63d5e51ac9f7f816d20d64c8a89f21241cc9490b275d2c4d6c9",
+    "evidence": [
+      [
+        903,
+        916
+      ]
+    ]
+  },
+  {
+    "board": "elevenlabs",
+    "role": "Full-Stack Engineer - Ads Engine",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
+    "location": "Remote",
+    "words": 743,
+    "india": [
+      663
+    ],
+    "remote": [
+      649,
+      690
+    ],
+    "sha256": "bae63f6d4827c4e68c657294dec6df1d56ad942f9ae65f1a661024cfabbe685c",
+    "evidence": [
+      [
+        646,
+        673
+      ]
+    ]
+  },
+  {
+    "board": "certa",
+    "role": "Senior Manager, Global Production Support (India)",
+    "url": "https://jobs.ashbyhq.com/certa/acc587b6-174e-4f58-bc09-86e8cd3f9ad9",
+    "location": "India",
+    "words": 1324,
+    "india": [
+      1052
+    ],
+    "remote": [
+      1030,
+      1070
+    ],
+    "sha256": "7f6872f9e4aace9707dc1e3a42a1b164aea6e418efb97fe2e5cf472b367326ec",
+    "evidence": []
+  },
+  {
+    "board": "certa",
+    "role": "Software Development Engineer II (SDE-2) Backend",
+    "url": "https://jobs.ashbyhq.com/certa/7045409d-3a8f-493f-b76f-113b849db8a4",
+    "location": "India",
+    "words": 835,
+    "india": [
+      123,
+      566
+    ],
+    "remote": [
+      544,
+      567,
+      581
+    ],
+    "sha256": "605ecc16dc2945114af9ca4ebd4b3daf885fa707135043c65191f74534810344",
+    "evidence": [
+      [
+        561,
+        573
+      ]
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+11 candidate listings, 6 with an annotated clause
+Each score counts full clauses retained, at most once per listing.
+Words        Opening         Ending    First India   First remote   Closest pair
+   32            0/6            0/6            3/6            4/6            5/6
+   64            0/6            0/6            4/6            6/6            6/6
+  128            0/6            4/6            4/6            6/6            6/6
+  256            1/6            4/6            4/6            6/6            6/6
+  512            2/6            6/6            5/6            6/6            6/6
+
+64-word audit | + retains a clause, - misses it, . has no label
+--+++ exa Forward Deployed Engineer, APJ • Singapore
+--+++ exa Solutions Architect, India • India
+---++ clickhouse Senior Forward-Deployed Engineer - India • India
+..... clickhouse Technical Account Manager Architect - India • India
+..... clickhouse Enterprise Account Executive - Delhi • India
+..... clickhouse Senior Software Engineer - Cloud Operator • United States
+..... clickhouse Senior Software Engineer - Cloud Operator • United Kingdom
+--+++ elevenlabs Deployment Strategist Lead - India • India
+--+++ elevenlabs Full-Stack Engineer - Ads Engine • Remote
+..... certa Senior Manager, Global Production Support (India) • India
+---++ certa Software Development Engineer II (SDE-2) Backend • India

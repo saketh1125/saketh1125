@@ -4,6 +4,10 @@
 
 I study how much of a codebase an AI agent needs to see to answer a question correctly. I keep two scores separate. Did the agent see the right lines? Did it use them to get the answer right?
 
+## 1 January 2027 · [Weave on unfamiliar TypeScript repositories](weave-evaluations.md)
+
+The primary model answered 36 of 36 questions correctly with 69.3% fewer tokens. I also measured source coverage, answer quality and combined model usage on a separate 48-question panel.
+
 ## 28 December 2026 · [Two correct lookups gave me a nine-second timeout that never existed](snapshot-replay/)
 
 Every version allowed six seconds. Combining values from different versions produced an impossible total in five of ten synthetic schedules. I tried two ways to keep the answer consistent in LanceDB. [Run the replay](snapshot-replay/replay.py) or [read all ten results](snapshot-replay/run.txt).
